@@ -1,5 +1,5 @@
 1. [그라운드룰](https://github.com/woowa-techcamp-2022/web-kiosk-leehyeongjun/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-2. [사용자 시나리오 분석](https://github.com/woowa-techcamp-2022/web-kiosk-leehyeongjun/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EB%B6%84%EC%84%9D)
+2. [앱 - 사용자간 인터랙션 분석](https://github.com/woowa-techcamp-2022/web-kiosk-leehyeongjun/wiki/%EC%95%B1---%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B0%84-%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98-%EB%B6%84%EC%84%9D)
 3. [API 명세](https://github.com/woowa-techcamp-2022/web-kiosk-leehyeongjun/wiki/API-%EB%AA%85%EC%84%B8)
 4. [ERD](https://github.com/woowa-techcamp-2022/web-kiosk-leehyeongjun/wiki/ERD)
 5. [팀 노션](https://www.notion.so/a03e4e51c9cb4f559cf4fcca4bdd3fcd)
