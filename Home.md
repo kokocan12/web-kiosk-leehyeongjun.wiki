@@ -2,3 +2,4 @@
 2. [API 명세](https://github.com/woowa-techcamp-2022/web-kiosk-leehyeongjun/wiki/API-%EB%AA%85%EC%84%B8)
 3. [ERD](https://github.com/woowa-techcamp-2022/web-kiosk-leehyeongjun/wiki/ERD)
 4. [팀 노션](https://www.notion.so/a03e4e51c9cb4f559cf4fcca4bdd3fcd)
+5. [기술적도전](https://github.com/woowa-techcamp-2022/web-kiosk-leehyeongjun/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84)
